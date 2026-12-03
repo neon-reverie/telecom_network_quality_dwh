@@ -1,0 +1,8 @@
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.pptx
+data/
