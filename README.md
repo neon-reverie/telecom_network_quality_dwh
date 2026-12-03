@@ -14,7 +14,7 @@
 Пайплайн построен по классической многослойной архитектуре DWH на базе **Python (Pandas, NumPy)** и аналитической колоночной СУБД **DuckDB**:
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#e6f0ff', 'primaryTextColor': '#172B4D', 'primaryBorderColor': '#0052CC', 'lineColor': '#5e6c84', 'secondaryColor': '#f4f5f7', 'tertiaryColor': '#ffffff'}}}%%
+%%{init: {'theme': 'base', 'themeCSS': 'svg { background-color: #ffffff; border-radius: 8px; padding: 12px; }', 'themeVariables': { 'primaryColor': '#e6f0ff', 'primaryTextColor': '#172B4D', 'primaryBorderColor': '#0052CC', 'lineColor': '#5e6c84', 'secondaryColor': '#f4f5f7', 'tertiaryColor': '#ffffff'}}}%%
 graph LR
     A[OSS / PM Counters<br>RAN & Transport] -->|01_synth_data_gen| B[(Raw Parquet<br>Staging Layer)]
     B -->|02_dq_and_etl<br>DQ Checks & Deduplication| C[(ODS Layer<br>ods_ran_clean)]
@@ -22,6 +22,7 @@ graph LR
     C -->|03_kpi_and_rca_mart<br>Busy Hour, NQI, RCA| E[(Data Mart<br>dm_site_quality_kpi)]
     E --> F[Executive Dashboard<br>Plotly Analytics]
 ```
+
 
 ### Ключевые инженерные и методологические решения:
 1. **Контроль качества данных (Data Quality Framework):**
