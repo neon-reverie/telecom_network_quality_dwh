@@ -14,6 +14,7 @@
 Пайплайн построен по классической многослойной архитектуре DWH на базе **Python (Pandas, NumPy)** и аналитической колоночной СУБД **DuckDB**:
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#e6f0ff', 'primaryTextColor': '#172B4D', 'primaryBorderColor': '#0052CC', 'lineColor': '#5e6c84', 'secondaryColor': '#f4f5f7', 'tertiaryColor': '#ffffff'}}}%%
 graph LR
     A[OSS / PM Counters<br>RAN & Transport] -->|01_synth_data_gen| B[(Raw Parquet<br>Staging Layer)]
     B -->|02_dq_and_etl<br>DQ Checks & Deduplication| C[(ODS Layer<br>ods_ran_clean)]
